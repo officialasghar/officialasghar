@@ -1,12 +1,16 @@
 <img src="banner_github.jpg" alt="GitHub Banner" width="100%" />
 
 # 💫 About Me:
-I am a final-year software engineering student at Arid Institute of Management and Sciences, Lahore, with expertise in AI, machine learning, deep learning, and data science. I have completed an AI course from Wise College and gained practical experience through an internship at Wise Software House.<br><br>Passionate about data science and AI, I am proficient in Python programming and driven by a curiosity for solving data-driven problems. I am seeking internship opportunities to enhance my skills, collaborate on innovative projects, and make a meaningful impact in these fields.<br><br>
+Highly motivated and results-driven AI Engineer and Data Scientist with a strong academic background, holding a BS in Software Engineering (CGPA: 3.76/4.0) and certifications in Data Science and Artificial Intelligence. Specialized in Generative AI with hands-on experience designing, fine-tuning, and deploying intelligent systems using Hugging Face and OpenAI ecosystems.
+
+Proficient in working with Large Language Models (LLMs), Transformer architectures, and Diffusion models, including practical implementation of Retrieval-Augmented Generation (RAG) pipelines using LangChain. Experienced in prompt engineering, model inference optimization, custom chatbot development, and integrating GenAI solutions into real-world applications. Demonstrated expertise in fine-tuning models (LoRA/PEFT), text-to-image workflows, and building production-ready AI services.
+
+Seeking a challenging, innovation-driven role where I can apply advanced Generative AI skills, contribute to impactful AI products, and continuously grow in areas such as LLM orchestration, multimodal models, and scalable AI systems..<br><br>
 
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/asghar-asad-malik-37ba5b252/) 
-[![2nd GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white)](https://github.com/asgharasad786)
+[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white)](https://github.com/asgharasad786)
 
 
 # 💻 Tech Stack:
